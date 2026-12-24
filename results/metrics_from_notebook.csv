@@ -1,0 +1,7 @@
+method,N,Accuracy,Macro_F1,Macro_Precision,Macro_Recall
+Majority,60,0.5,0.333333,0.25,0.5
+Qwen_with_gold_type,60,0.533333,0.497608,0.546584,0.533333
+Qwen_without_type,60,0.533333,0.487179,0.552083,0.533333
+Rule_based,60,0.5,0.333333,0.25,0.5
+TFIDF_full,60,0.616667,0.615706,0.617845,0.616667
+TFIDF_local,60,0.7,0.699666,0.700893,0.7

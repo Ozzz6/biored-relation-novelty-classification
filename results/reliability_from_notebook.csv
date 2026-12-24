@@ -1,0 +1,3 @@
+method,strict_rate,recovered_rate,invalid_rate,quote_match_rate,token_limit_rate,mean_seconds,mean_input_tokens,mean_output_tokens
+Qwen_with_gold_type,0.966667,0.033333,0.0,0.9,0.0,7.656923,680.733333,92.333333
+Qwen_without_type,1.0,0.0,0.0,0.9,0.0,7.411938,672.283333,90.916667

@@ -1,0 +1,5 @@
+without_relation_type_correct,with_relation_type_correct,count
+False,False,25
+False,True,3
+True,False,3
+True,True,29

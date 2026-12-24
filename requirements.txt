@@ -1,0 +1,22 @@
+# CENG599 Q5 - BioRED: Biomedical Relation Novelty Classification
+# Original environment: Google Colab, NVIDIA Tesla T4 GPU
+# Recorded PyTorch: 2.14.1+cu130; CUDA: 13.0
+# Install: python -m pip install -r requirements.txt
+# Select a GPU runtime and retain Colab's CUDA-enabled PyTorch.
+# The three pinned versions match the notebook's installation cell.
+
+transformers==4.51.3
+accelerate==1.6.0
+bitsandbytes==0.49.0
+
+# Retain preinstalled GPU PyTorch; other versions were not verified.
+torch
+numpy
+pandas
+matplotlib
+scikit-learn
+huggingface-hub
+ipython
+
+# google.colab is provided by the Colab runtime.
+# BioRED data and Qwen2.5-7B-Instruct weights are downloaded by the notebook.
